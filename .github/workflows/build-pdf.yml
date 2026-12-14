@@ -17,7 +17,7 @@ jobs:
       - name: Convert markdown to PDF
         uses: baileyjm02/markdown-to-pdf@v1
         with:
-          input_path: Denis_Kozhevnikov_CV.md
+          input_path: GameDeveloper_Denis_Kozhevnikov_CV.md
           output_dir: ./
           build_pdf: true
 
@@ -25,12 +25,26 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: resume-pdf
-          path: Denis_Kozhevnikov_CV.pdf
+          path: GameDeveloper_Denis_Kozhevnikov_CV.pdf
+        
+      - name: Convert markdown to PDF
+        uses: baileyjm02/markdown-to-pdf@v1
+        with:
+          input_path: Gamedesigner_Denis_Kozhevnikov_CV.md
+          output_dir: ./
+          build_pdf: true
+
+      - name: Upload PDF as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: resume-pdf
+          path: Gamedesigner_Denis_Kozhevnikov_CV.pdf
         
       - name: Commit PDF to repository
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add Denis_Kozhevnikov_CV.pdf
+          git add GameDeveloper_Denis_Kozhevnikov_CV.pdf
+          git add Gamedesigner_Denis_Kozhevnikov_CV.pdf
           git diff --staged --quiet || git commit -m "Автообновление резюме PDF [skip ci]"
           git push
