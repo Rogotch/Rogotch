@@ -1,5 +1,5 @@
 # Game Developer (Unity3D / Godot Engine)
-[📄 Скачать резюме PDF](https://raw.githubusercontent.com/Rogotch/Rogotch/main/Denis_Kozhevnikov_CV.pdf)
+[📄 Скачать резюме PDF](https://raw.githubusercontent.com/Rogotch/Rogotch/main/GameDeveloper_Denis_Kozhevnikov_CV.pdf)
 
 [✨ Смотреть портфолио](https://rogotch.github.io/)
 
