@@ -24,7 +24,7 @@ jobs:
       - name: Upload PDF as artifact
         uses: actions/upload-artifact@v4
         with:
-          name: resume-pdf
+          name: resume-gamedev-pdf
           path: GameDeveloper_Denis_Kozhevnikov_CV.pdf
         
       - name: Convert markdown to PDF
@@ -37,7 +37,7 @@ jobs:
       - name: Upload PDF as artifact
         uses: actions/upload-artifact@v4
         with:
-          name: resume-pdf
+          name: resume-gamedesigner-pdf
           path: Gamedesigner_Denis_Kozhevnikov_CV.pdf
         
       - name: Commit PDF to repository
