@@ -1,14 +1,23 @@
 
-<h3 align="center">👋 Hi there! I'm Denis</h3>
+<h3 align="center">👋 Hello! I am Denis, Game Developer and Gamedesigner</h3>
 <p align="center">
   🎮<a href="https://steamcommunity.com/id/rogotch">Steam Profile</a> •
   🐣<a href="https://twitter.com/rogotch">Twitter</a>
   💬<a href="https://t.me/rogotch">Telegram</a>
   📱<a href="https://discordapp.com/users/468432385487142912">Discord</a>
 </p>
+<p align="center">
+  <a href="https://github.com/Rogotch/Rogotch/blob/main/GameDeveloper_Denis_Kozhevnikov_CV.md">Game developer CV (RU)</a>
+  <a href="https://github.com/Rogotch/Rogotch/blob/main/Gamedesigner_Denis_Kozhevnikov_CV.md">Gamedesigner CV (RU)</a>
+  <a href="https://rogotch.github.io/">Portfolio (RU)</a>
+</p>
 
 ---
-Game Developer on Godot Engine and Unity Engine. RU / ENG
+I've wanted to make games since I was a kid, I started after college and to be honest, I LOVE it.
+
+I've made a bunch of game jams, worked on [Dead Weight](https://store.steampowered.com/app/2646720/Dead_Weight/) and want to create more and more human-made games!
+
+RU / ENG
 
 <!--
 **Rogotch/Rogotch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
