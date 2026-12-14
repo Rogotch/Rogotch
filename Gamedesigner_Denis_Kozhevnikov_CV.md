@@ -1,5 +1,7 @@
 # Game Designer
 
+[📄 Скачать резюме PDF](https://raw.githubusercontent.com/Rogotch/Rogotch/main/Gamedesigner_Denis_Kozhevnikov_CV.pdf)
+
 [✨ Смотреть портфолио](https://rogotch.github.io/)
 
 | ФИО                          | Год рождения | Формат работы | Занятость          | Опыт работы     |
